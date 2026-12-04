@@ -1,0 +1,8 @@
+name: pdfdownloader
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python
+  - httpx
+  - beautifulsoup4
