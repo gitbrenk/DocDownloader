@@ -1,2 +1,7 @@
 env/
 __pycache__/
+
+# Environment / secrets (never commit real keys; .env.example is OK)
+.env
+.env.*
+!.env.example
